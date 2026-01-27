@@ -27,7 +27,7 @@ https://slickdeals.net/promo-codes
 All web pages within the promo-codes subdomain
 
 ### Time Coupons
-Inactive: Was a subpage of https://www.time.com/
+Inactive: Was a subdomain of https://www.time.com/
 https://web.archive.org/web/20241003014013/https://time.com/coupons
 All web pages within the /coupons subdomain
 
@@ -36,28 +36,28 @@ https://www.independent.co.uk/vouchercodes
 All web pages within the voucher codes subdomain
 
 ### Wired coupons
-Inactive: Was a subpage https://www.wired.com/coupons
+Inactive: Was a subdomain https://www.wired.com/coupons
 https://web.archive.org/web/20241109010030/https://www.wired.com/coupons (Wayback not loading well)
 All web pages within the /coupon subdomain
 
 ### Washington Post Discounts Subpage
-Inactive: Was a subpage of https://www.washingtonpost.com/
+Inactive: Was a subdomain of https://www.washingtonpost.com/
 https://web.archive.org/web/20231122135436/https://www.washingtonpost.com/coupons
 All web pages within the /coupons subdomain
 
 ### LA Times Discounts
-Inactive: Was a subpage of https://www.latimes.com/
+Inactive: Was a subdomain of https://www.latimes.com/
 https://web.archive.org/web/20241005004825/https://www.latimes.com/coupon-codes
 All web pages within the /coupon-codes subdomain
 
 ### Le Monde Discounts Subpage
-Inactive: Was a subpage of https://www.lemonde.fr/en/
+Inactive: Was a subdomain of https://www.lemonde.fr/en/
 
 ### Frankfurter Allgemeine Zeitung
-Inactive: Was a subpage of https://www.faz.net/aktuell/
+Inactive: Was a subdomain of https://www.faz.net/aktuell/
 
 ### ABC Discounts Subpage
-Inactive: Was a subpage of https://www.abc.es/
+Inactive: Was a subdomain of https://www.abc.es/
 
 ## Modules
 
