@@ -50,6 +50,9 @@ Inactive: Was a subdomain of https://www.latimes.com/
 https://web.archive.org/web/20241005004825/https://www.latimes.com/coupon-codes
 All web pages within the /coupon-codes subdomain
 
+### Nouvelobs
+Inactive: Was a subdomain of https://www.nouvelobs.com/
+
 ### Le Monde Discounts Subpage
 Inactive: Was a subdomain of https://www.lemonde.fr/en/
 
