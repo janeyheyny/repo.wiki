@@ -2,11 +2,11 @@
 
 ## Sites
 
-### Seeder De Boer
-https://www.seederdeboer.nl/
-
 ### Rank & Style 
 https://www.rankandstyle.com/
+
+### Seeder De Boer
+https://www.seederdeboer.nl/
 
 ### Cupon-es 
 https://cupon.es/
