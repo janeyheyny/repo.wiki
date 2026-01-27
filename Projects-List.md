@@ -1,4 +1,4 @@
-# List of recent websites I have worked on
+# List of some websites I have worked on:
 
 ## Sites
 
