@@ -78,7 +78,7 @@ https://www.tecmundo.com.br/produto/402751-cupom-insider.htm
 
 At Samwise, we developed websites and subdomains for partners with a variety of components and widgets. Modules were also created that are injected into existing sites and linked to our coupon codes and CMS
 
-Following the Google update in 2024, unfortunately, many sites I worked on were affected and are no longer live. You can read more about this [here](https://ec.europa.eu/commission/presscorner/detail/en/ip_25_2675). I have used the Wayback Machine to display sites that are no longer active. Refresh if you see a 504 error
+Following the Google update in 2024, unfortunately, many sites I worked on were affected and are no longer live. You can read more about this [here](https://ec.europa.eu/commission/presscorner/detail/en/ip_25_2675). I have used the Wayback Machine to display sites that are no longer active. Refresh if you see an error
 
 
 For early career projects, please see my Git Hub folder [2021](https://github.com/janeyheyny/2021) 
