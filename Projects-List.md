@@ -1,6 +1,9 @@
-# List of some websites I have worked on:
+# List of some websites and platforms I have worked on:
 
 ## Sites
+
+### Silhouette (current) 
+https://app.silhouette.exchange/
 
 ### Rank & Style 
 https://www.rankandstyle.com/
